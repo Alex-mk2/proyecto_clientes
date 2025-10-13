@@ -1,7 +1,7 @@
-package service;
+package com.proyecto.clientes.service;
 import org.springframework.stereotype.Service;
-import repository.usuarioRepository;
-import entity.usuarioEntity;
+import com.proyecto.clientes.repository.usuarioRepository;
+import com.proyecto.clientes.entity.usuarioEntity;
 
 import java.util.List;
 

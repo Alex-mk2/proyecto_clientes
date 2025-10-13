@@ -1,4 +1,4 @@
-package entity;
+package com.proyecto.clientes.entity;
 
 
 import jakarta.persistence.*;
