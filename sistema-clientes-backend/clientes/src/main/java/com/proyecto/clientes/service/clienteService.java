@@ -6,6 +6,7 @@ import java.util.List;
 
 @Service
 public class clienteService {
+
     private final clienteRepository clienteRepository;
 
     public clienteService(clienteRepository clienteRepository) {
@@ -21,11 +22,12 @@ public class clienteService {
     }
 
     public clienteEntity updateCliente(Long id, clienteEntity clienteDetails) {
-        clienteEntity cliente = getClienteById(id);
+        clienteEntity cliente = clienteRepository.findById(id).orElse(null);
         if (cliente != null) {
             cliente.setNombre(clienteDetails.getNombre());
             cliente.setEmail(clienteDetails.getEmail());
             cliente.setTelefono(clienteDetails.getTelefono());
+            cliente.setDireccion(clienteDetails.getDireccion());
             return clienteRepository.save(cliente);
         }
         return null;

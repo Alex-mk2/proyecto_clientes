@@ -4,28 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5eaadea8-e1bf-46c9-862f-ff566e3bf184" name="Changes" comment="Cambios en la estructura">
-      <change afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/jpa.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/sqldialects.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/ddl_clienteEntity.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/controller/clienteController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/controller/ticketController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/controller/usuarioController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+    <list default="true" id="5eaadea8-e1bf-46c9-862f-ff566e3bf184" name="Changes" comment="Creacion de pruebas unitarias con mokito">
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/clientesTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/usuarioTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/entity/clienteEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/entity/clienteEntity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/entity/ticketEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/entity/ticketEntity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/entity/usuarioEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/entity/usuarioEntity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/repository/clienteRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/repository/clienteRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/repository/ticketRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/repository/ticketRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/repository/usuarioRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/repository/usuarioRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/service/clienteService.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/service/clienteService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/service/ticketService.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/service/ticketService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/service/usuarioService.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/service/usuarioService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/resources/application.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/proyecto CRM.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/service/clienteService.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/service/clienteService.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -65,6 +49,15 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "JUnit.clientesTest.testCreateCliente.executor": "Run",
+    "JUnit.clientesTest.testDeleteCliente.executor": "Run",
+    "JUnit.clientesTest.testGetClienteById.executor": "Run",
+    "JUnit.clientesTest.testUpdateCliente.executor": "Run",
+    "JUnit.usuarioTest.executor": "Run",
+    "JUnit.usuarioTest.testDeleteUsuario.executor": "Run",
+    "JUnit.usuarioTest.testFindByIdUsuario.executor": "Run",
+    "JUnit.usuarioTest.testSaveUsuario.executor": "Run",
+    "JUnit.usuarioTest.testUpdateUsuario.executor": "Run",
     "Maven.clientes [clean].executor": "Run",
     "Maven.clientes [install].executor": "Run",
     "Maven.clientes [org.apache.maven.plugins:maven-clean-plugin:3.4.1:clean].executor": "Run",
@@ -96,7 +89,86 @@
     ]
   }
 }]]></component>
-  <component name="RunManager">
+  <component name="RunManager" selected="JUnit.clientesTest.testDeleteCliente">
+    <configuration name="clientesTest.testCreateCliente" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="clientes" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.proyecto.clientes.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.proyecto.clientes" />
+      <option name="MAIN_CLASS_NAME" value="com.proyecto.clientes.clientesTest" />
+      <option name="METHOD_NAME" value="testCreateCliente" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="clientesTest.testDeleteCliente" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="clientes" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.proyecto.clientes.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.proyecto.clientes" />
+      <option name="MAIN_CLASS_NAME" value="com.proyecto.clientes.clientesTest" />
+      <option name="METHOD_NAME" value="testDeleteCliente" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="clientesTest.testGetClienteById" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="clientes" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.proyecto.clientes.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.proyecto.clientes" />
+      <option name="MAIN_CLASS_NAME" value="com.proyecto.clientes.clientesTest" />
+      <option name="METHOD_NAME" value="testGetClienteById" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="clientesTest.testUpdateCliente" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="clientes" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.proyecto.clientes.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.proyecto.clientes" />
+      <option name="MAIN_CLASS_NAME" value="com.proyecto.clientes.clientesTest" />
+      <option name="METHOD_NAME" value="testUpdateCliente" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="usuarioTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="clientes" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.proyecto.clientes.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.proyecto.clientes" />
+      <option name="MAIN_CLASS_NAME" value="com.proyecto.clientes.usuarioTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="ClientesApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
       <module name="clientes" />
@@ -105,6 +177,15 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.clientesTest.testDeleteCliente" />
+        <item itemvalue="JUnit.clientesTest.testUpdateCliente" />
+        <item itemvalue="JUnit.clientesTest.testGetClienteById" />
+        <item itemvalue="JUnit.clientesTest.testCreateCliente" />
+        <item itemvalue="JUnit.usuarioTest" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -121,7 +202,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1760370750068</updated>
-      <workItem from="1760370751847" duration="7456000" />
+      <workItem from="1760370751847" duration="11152000" />
     </task>
     <task id="LOCAL-00001" summary="Cambios en la estructura">
       <option name="closed" value="true" />
@@ -131,14 +212,35 @@
       <option name="project" value="LOCAL" />
       <updated>1760370861791</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Avances proyecto CRM, se adjunta documento de avance y modelo de diagrama">
+      <option name="closed" value="true" />
+      <created>1760382339434</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1760382339435</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Cambios en la estructura" />
-    <option name="LAST_COMMIT_MESSAGE" value="Cambios en la estructura" />
+    <MESSAGE value="Avances proyecto CRM, se adjunta documento de avance y modelo de diagrama" />
+    <MESSAGE value="Creacion de pruebas unitarias con mokito" />
+    <option name="LAST_COMMIT_MESSAGE" value="Creacion de pruebas unitarias con mokito" />
   </component>
 </project>
