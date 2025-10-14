@@ -25,7 +25,7 @@ class ClientesTest {
     }
 
     @Test
-    public void testCreateCliente(){
+    void testCreateCliente(){
         clienteEntity cliente = new clienteEntity();
         cliente.setId_cliente(1L);
         cliente.setNombre("Juan Perez");
@@ -40,7 +40,7 @@ class ClientesTest {
     }
 
     @Test
-    public void testGetClienteById() {
+    void testGetClienteById() {
         clienteEntity cliente = new clienteEntity();
         cliente.setId_cliente(1L);
         cliente.setNombre("Juan Perez");
@@ -57,7 +57,7 @@ class ClientesTest {
     }
 
     @Test
-    public void testUpdateCliente() {
+    void testUpdateCliente() {
         clienteEntity cliente = new clienteEntity();
         cliente.setId_cliente(1L);
         cliente.setNombre("Juan Perez");
@@ -73,7 +73,7 @@ class ClientesTest {
     }
 
     @Test
-    public void testDeleteCliente() {
+    void testDeleteCliente() {
         clienteEntity cliente = new clienteEntity();
         cliente.setId_cliente(1L);
         cliente.setNombre("Juan Perez");

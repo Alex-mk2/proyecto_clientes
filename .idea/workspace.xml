@@ -4,11 +4,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5eaadea8-e1bf-46c9-862f-ff566e3bf184" name="Changes" comment="Creacion de pruebas unitarias con mokito">
-      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/TicketsTest.java" afterDir="false" />
+    <list default="true" id="5eaadea8-e1bf-46c9-862f-ff566e3bf184" name="Changes" comment="Pruebas unitarias terminadas">
+      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/resources/application-test.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/repository/clienteRepositoryH2IT.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/repository/ticketRepositoryH2IT.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/repository/usuarioRepositoryH2IT.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/clientesTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/ClientesTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/usuarioTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/UsuarioTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/ClientesApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/ClientesApplicationTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/ClientesTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/ClientesTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/TicketsTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/TicketsTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/UsuarioTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/UsuarioTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -25,151 +32,168 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "Alex-mk2"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Alex-mk2&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/Alex-mk2/proyecto_clientes.git",
-    "accountId": "79aef602-76d8-4433-b7aa-b60c2fbd3c33"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Alex-mk2/proyecto_clientes.git&quot;,
+    &quot;accountId&quot;: &quot;79aef602-76d8-4433-b7aa-b60c2fbd3c33&quot;
   }
-}]]></component>
+}</component>
   <component name="ProblemsViewState">
     <option name="selectedTabId" value="CurrentFile" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "customColor": "",
-  "associatedIndex": 4
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 4
+}</component>
   <component name="ProjectId" id="341AXyqkeLbLlKo47HfNsHZuSLt" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "JUnit.TicketsTest.executor": "Run",
-    "JUnit.TicketsTest.testCreateTicket.executor": "Run",
-    "JUnit.TicketsTest.testGetTicketById.executor": "Run",
-    "JUnit.clientesTest.testCreateCliente.executor": "Run",
-    "JUnit.clientesTest.testDeleteCliente.executor": "Run",
-    "JUnit.clientesTest.testGetClienteById.executor": "Run",
-    "JUnit.clientesTest.testUpdateCliente.executor": "Run",
-    "JUnit.usuarioTest.executor": "Run",
-    "JUnit.usuarioTest.testDeleteUsuario.executor": "Run",
-    "JUnit.usuarioTest.testFindByIdUsuario.executor": "Run",
-    "JUnit.usuarioTest.testSaveUsuario.executor": "Run",
-    "JUnit.usuarioTest.testUpdateUsuario.executor": "Run",
-    "Maven.clientes [clean].executor": "Run",
-    "Maven.clientes [install].executor": "Run",
-    "Maven.clientes [org.apache.maven.plugins:maven-clean-plugin:3.4.1:clean].executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RequestMappingsPanelOrder0": "0",
-    "RequestMappingsPanelOrder1": "1",
-    "RequestMappingsPanelWidth0": "75",
-    "RequestMappingsPanelWidth1": "75",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "Spring Boot.ClientesApplication.executor": "Run",
-    "git-widget-placeholder": "master",
-    "junie.onboarding.icon.badge.shown": "true",
-    "kotlin-language-version-configured": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "to.speed.mode.migration.done": "true",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;JUnit.ClientesApplicationTests.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ClientesTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.TicketsTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.TicketsTest.testCreateTicket.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.TicketsTest.testGetTicketById.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UsuarioTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.clienteRepositoryH2IT.deleteByIdCliente.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.clienteRepositoryH2IT.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.clienteRepositoryH2IT.findByIdCliente.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.clienteRepositoryH2IT.saveCliente.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.clienteRepositoryH2IT.updateCliente.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.clientesTest.testCreateCliente.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.clientesTest.testDeleteCliente.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.clientesTest.testGetClienteById.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.clientesTest.testUpdateCliente.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ticketRepositoryH2IT.createTicket.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ticketRepositoryH2IT.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.usuarioRepositoryH2IT.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.usuarioTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.usuarioTest.testDeleteUsuario.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.usuarioTest.testFindByIdUsuario.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.usuarioTest.testSaveUsuario.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.usuarioTest.testUpdateUsuario.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.clientes [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.clientes [install].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.clientes [org.apache.maven.plugins:maven-clean-plugin:3.4.1:clean].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Spring Boot.ClientesApplication.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   },
-  "keyToStringList": {
-    "DatabaseDriversLRU": [
-      "postgresql",
-      "mysql"
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;postgresql&quot;,
+      &quot;mysql&quot;
     ]
   }
-}]]></component>
-  <component name="RunManager" selected="JUnit.TicketsTest">
-    <configuration name="ClientesTest.testDeleteCliente" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="com.proyecto.clientes.repository" />
+    </key>
+  </component>
+  <component name="RunManager" selected="JUnit.usuarioRepositoryH2IT">
+    <configuration name="clienteRepositoryH2IT" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="clientes" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.proyecto.clientes.ClientesTest" />
+          <option name="PATTERN" value="com.proyecto.clientes.repository.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
-      <option name="PACKAGE_NAME" value="com.proyecto.clientes" />
-      <option name="MAIN_CLASS_NAME" value="com.proyecto.clientes.ClientesTest" />
-      <option name="METHOD_NAME" value="testDeleteCliente" />
-      <option name="TEST_OBJECT" value="method" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="ClientesTest.testUpdateCliente" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="clientes" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.proyecto.clientes.ClientesTest" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="com.proyecto.clientes" />
-      <option name="MAIN_CLASS_NAME" value="com.proyecto.clientes.ClientesTest" />
-      <option name="METHOD_NAME" value="testUpdateCliente" />
-      <option name="TEST_OBJECT" value="method" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="TicketsTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="clientes" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.proyecto.clientes.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="com.proyecto.clientes" />
-      <option name="MAIN_CLASS_NAME" value="com.proyecto.clientes.TicketsTest" />
+      <option name="PACKAGE_NAME" value="com.proyecto.clientes.repository" />
+      <option name="MAIN_CLASS_NAME" value="com.proyecto.clientes.repository.clienteRepositoryH2IT" />
       <option name="TEST_OBJECT" value="class" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="TicketsTest.testCreateTicket" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+    <configuration name="clienteRepositoryH2IT.updateCliente" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="clientes" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.proyecto.clientes.*" />
+          <option name="PATTERN" value="com.proyecto.clientes.repository.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
-      <option name="PACKAGE_NAME" value="com.proyecto.clientes" />
-      <option name="MAIN_CLASS_NAME" value="com.proyecto.clientes.TicketsTest" />
-      <option name="METHOD_NAME" value="testCreateTicket" />
+      <option name="PACKAGE_NAME" value="com.proyecto.clientes.repository" />
+      <option name="MAIN_CLASS_NAME" value="com.proyecto.clientes.repository.clienteRepositoryH2IT" />
+      <option name="METHOD_NAME" value="updateCliente" />
       <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="TicketsTest.testGetTicketById" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+    <configuration name="ticketRepositoryH2IT" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="clientes" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.proyecto.clientes.*" />
+          <option name="PATTERN" value="com.proyecto.clientes.repository.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
-      <option name="PACKAGE_NAME" value="com.proyecto.clientes" />
-      <option name="MAIN_CLASS_NAME" value="com.proyecto.clientes.TicketsTest" />
-      <option name="METHOD_NAME" value="testGetTicketById" />
+      <option name="PACKAGE_NAME" value="com.proyecto.clientes.repository" />
+      <option name="MAIN_CLASS_NAME" value="com.proyecto.clientes.repository.ticketRepositoryH2IT" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ticketRepositoryH2IT.createTicket" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="clientes" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.proyecto.clientes.repository.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.proyecto.clientes.repository" />
+      <option name="MAIN_CLASS_NAME" value="com.proyecto.clientes.repository.ticketRepositoryH2IT" />
+      <option name="METHOD_NAME" value="createTicket" />
       <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="usuarioRepositoryH2IT" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="clientes" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.proyecto.clientes.repository.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.proyecto.clientes.repository" />
+      <option name="MAIN_CLASS_NAME" value="com.proyecto.clientes.repository.usuarioRepositoryH2IT" />
+      <option name="TEST_OBJECT" value="class" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -184,11 +208,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="JUnit.TicketsTest" />
-        <item itemvalue="JUnit.TicketsTest.testGetTicketById" />
-        <item itemvalue="JUnit.TicketsTest.testCreateTicket" />
-        <item itemvalue="JUnit.ClientesTest.testDeleteCliente" />
-        <item itemvalue="JUnit.ClientesTest.testUpdateCliente" />
+        <item itemvalue="JUnit.usuarioRepositoryH2IT" />
+        <item itemvalue="JUnit.ticketRepositoryH2IT.createTicket" />
+        <item itemvalue="JUnit.ticketRepositoryH2IT" />
+        <item itemvalue="JUnit.clienteRepositoryH2IT" />
+        <item itemvalue="JUnit.clienteRepositoryH2IT.updateCliente" />
       </list>
     </recent_temporary>
   </component>
@@ -207,7 +231,11 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1760370750068</updated>
-      <workItem from="1760370751847" duration="12502000" />
+      <workItem from="1760370751847" duration="12561000" />
+      <workItem from="1760417265253" duration="1635000" />
+      <workItem from="1760463843428" duration="8140000" />
+      <workItem from="1760474847042" duration="2000" />
+      <workItem from="1760475085467" duration="630000" />
     </task>
     <task id="LOCAL-00001" summary="Cambios en la estructura">
       <option name="closed" value="true" />
@@ -233,7 +261,15 @@
       <option name="project" value="LOCAL" />
       <updated>1760405249131</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Pruebas unitarias terminadas">
+      <option name="closed" value="true" />
+      <created>1760406587370</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1760406587370</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -254,6 +290,7 @@
     <MESSAGE value="Cambios en la estructura" />
     <MESSAGE value="Avances proyecto CRM, se adjunta documento de avance y modelo de diagrama" />
     <MESSAGE value="Creacion de pruebas unitarias con mokito" />
-    <option name="LAST_COMMIT_MESSAGE" value="Creacion de pruebas unitarias con mokito" />
+    <MESSAGE value="Pruebas unitarias terminadas" />
+    <option name="LAST_COMMIT_MESSAGE" value="Pruebas unitarias terminadas" />
   </component>
 </project>

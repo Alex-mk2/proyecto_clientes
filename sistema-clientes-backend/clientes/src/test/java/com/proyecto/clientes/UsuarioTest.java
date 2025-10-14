@@ -7,9 +7,7 @@ import org.junit.jupiter.api.Test;
 import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
-
 import java.util.Optional;
-
 import static org.mockito.Mockito.when;
 
 class UsuarioTest{
@@ -26,7 +24,7 @@ class UsuarioTest{
     }
 
     @Test
-    public void testFindByIdUsuario(){
+    void testFindByIdUsuario(){
         usuarioEntity usuario = new usuarioEntity();
         usuario.setId_usuario(1L);
         usuario.setUsername("testuser");
@@ -43,7 +41,7 @@ class UsuarioTest{
     }
 
     @Test
-    public void testSaveUsuario(){
+    void testSaveUsuario(){
         usuarioEntity usuario = new usuarioEntity();
         usuario.setId_usuario(2L);
         usuario.setUsername("newuser");
@@ -60,7 +58,7 @@ class UsuarioTest{
     }
 
     @Test
-    public void testDeleteUsuario() {
+    void testDeleteUsuario() {
         usuarioEntity usuario = new usuarioEntity();
         usuario.setId_usuario(3L);
         usuario.setUsername("deleteuser");
@@ -76,7 +74,7 @@ class UsuarioTest{
     }
 
     @Test
-    public void testUpdateUsuario() {
+    void testUpdateUsuario() {
         usuarioEntity usuario = new usuarioEntity();
         usuario.setId_usuario(4L);
         usuario.setUsername("updateuser");

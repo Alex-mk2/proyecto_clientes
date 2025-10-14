@@ -24,7 +24,7 @@ public class TicketsTest {
     }
 
     @Test
-    public void testCreateTicket() {
+    void testCreateTicket() {
         ticketEntity ticket = new ticketEntity();
         ticket.setId_ticket(1L);
         ticket.setId_usuario(1L);
@@ -42,7 +42,7 @@ public class TicketsTest {
     }
 
     @Test
-    public void testGetTicketById() {
+    void testGetTicketById() {
         ticketEntity ticket = new ticketEntity();
         ticket.setId_ticket(1L);
         ticket.setId_usuario(1L);
@@ -60,7 +60,7 @@ public class TicketsTest {
     }
 
     @Test
-    public void testUpdateTicket() {
+    void testUpdateTicket() {
         ticketEntity ticket = new ticketEntity();
         ticket.setId_ticket(1L);
         ticket.setId_usuario(1L);
@@ -84,7 +84,7 @@ public class TicketsTest {
     }
 
     @Test
-    public void testDeleteTicket() {
+    void testDeleteTicket() {
         ticketEntity ticket = new ticketEntity();
         ticket.setId_ticket(1L);
         ticket.setId_usuario(1L);
