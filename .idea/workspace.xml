@@ -5,11 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="5eaadea8-e1bf-46c9-862f-ff566e3bf184" name="Changes" comment="Creacion de pruebas unitarias con mokito">
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/clientesTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/usuarioTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/TicketsTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/service/clienteService.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/service/clienteService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/clientesTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/ClientesTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/usuarioTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/UsuarioTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,6 +37,9 @@
     "accountId": "79aef602-76d8-4433-b7aa-b60c2fbd3c33"
   }
 }]]></component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
   <component name="ProjectColorInfo"><![CDATA[{
   "customColor": "",
   "associatedIndex": 4
@@ -49,6 +51,9 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "JUnit.TicketsTest.executor": "Run",
+    "JUnit.TicketsTest.testCreateTicket.executor": "Run",
+    "JUnit.TicketsTest.testGetTicketById.executor": "Run",
     "JUnit.clientesTest.testCreateCliente.executor": "Run",
     "JUnit.clientesTest.testDeleteCliente.executor": "Run",
     "JUnit.clientesTest.testGetClienteById.executor": "Run",
@@ -89,72 +94,40 @@
     ]
   }
 }]]></component>
-  <component name="RunManager" selected="JUnit.clientesTest.testDeleteCliente">
-    <configuration name="clientesTest.testCreateCliente" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="JUnit.TicketsTest">
+    <configuration name="ClientesTest.testDeleteCliente" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="clientes" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.proyecto.clientes.*" />
+          <option name="PATTERN" value="com.proyecto.clientes.ClientesTest" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
       <option name="PACKAGE_NAME" value="com.proyecto.clientes" />
-      <option name="MAIN_CLASS_NAME" value="com.proyecto.clientes.clientesTest" />
-      <option name="METHOD_NAME" value="testCreateCliente" />
-      <option name="TEST_OBJECT" value="method" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="clientesTest.testDeleteCliente" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="clientes" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.proyecto.clientes.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="com.proyecto.clientes" />
-      <option name="MAIN_CLASS_NAME" value="com.proyecto.clientes.clientesTest" />
+      <option name="MAIN_CLASS_NAME" value="com.proyecto.clientes.ClientesTest" />
       <option name="METHOD_NAME" value="testDeleteCliente" />
       <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="clientesTest.testGetClienteById" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+    <configuration name="ClientesTest.testUpdateCliente" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="clientes" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.proyecto.clientes.*" />
+          <option name="PATTERN" value="com.proyecto.clientes.ClientesTest" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
       <option name="PACKAGE_NAME" value="com.proyecto.clientes" />
-      <option name="MAIN_CLASS_NAME" value="com.proyecto.clientes.clientesTest" />
-      <option name="METHOD_NAME" value="testGetClienteById" />
-      <option name="TEST_OBJECT" value="method" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="clientesTest.testUpdateCliente" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="clientes" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.proyecto.clientes.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="com.proyecto.clientes" />
-      <option name="MAIN_CLASS_NAME" value="com.proyecto.clientes.clientesTest" />
+      <option name="MAIN_CLASS_NAME" value="com.proyecto.clientes.ClientesTest" />
       <option name="METHOD_NAME" value="testUpdateCliente" />
       <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="usuarioTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+    <configuration name="TicketsTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="clientes" />
       <extension name="coverage">
         <pattern>
@@ -163,8 +136,40 @@
         </pattern>
       </extension>
       <option name="PACKAGE_NAME" value="com.proyecto.clientes" />
-      <option name="MAIN_CLASS_NAME" value="com.proyecto.clientes.usuarioTest" />
+      <option name="MAIN_CLASS_NAME" value="com.proyecto.clientes.TicketsTest" />
       <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TicketsTest.testCreateTicket" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="clientes" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.proyecto.clientes.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.proyecto.clientes" />
+      <option name="MAIN_CLASS_NAME" value="com.proyecto.clientes.TicketsTest" />
+      <option name="METHOD_NAME" value="testCreateTicket" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TicketsTest.testGetTicketById" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="clientes" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.proyecto.clientes.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.proyecto.clientes" />
+      <option name="MAIN_CLASS_NAME" value="com.proyecto.clientes.TicketsTest" />
+      <option name="METHOD_NAME" value="testGetTicketById" />
+      <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -179,11 +184,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="JUnit.clientesTest.testDeleteCliente" />
-        <item itemvalue="JUnit.clientesTest.testUpdateCliente" />
-        <item itemvalue="JUnit.clientesTest.testGetClienteById" />
-        <item itemvalue="JUnit.clientesTest.testCreateCliente" />
-        <item itemvalue="JUnit.usuarioTest" />
+        <item itemvalue="JUnit.TicketsTest" />
+        <item itemvalue="JUnit.TicketsTest.testGetTicketById" />
+        <item itemvalue="JUnit.TicketsTest.testCreateTicket" />
+        <item itemvalue="JUnit.ClientesTest.testDeleteCliente" />
+        <item itemvalue="JUnit.ClientesTest.testUpdateCliente" />
       </list>
     </recent_temporary>
   </component>
@@ -202,7 +207,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1760370750068</updated>
-      <workItem from="1760370751847" duration="11152000" />
+      <workItem from="1760370751847" duration="12502000" />
     </task>
     <task id="LOCAL-00001" summary="Cambios en la estructura">
       <option name="closed" value="true" />
@@ -220,7 +225,15 @@
       <option name="project" value="LOCAL" />
       <updated>1760382339435</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Creacion de pruebas unitarias con mokito">
+      <option name="closed" value="true" />
+      <created>1760405249131</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1760405249131</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

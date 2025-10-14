@@ -12,7 +12,7 @@ import com.proyecto.clientes.entity.clienteEntity;
 import static org.mockito.Mockito.when;
 
 
-class clientesTest{
+class ClientesTest {
     @InjectMocks
     private clienteService clienteService;
 

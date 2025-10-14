@@ -12,7 +12,7 @@ import java.util.Optional;
 
 import static org.mockito.Mockito.when;
 
-class usuarioTest{
+class UsuarioTest{
 
     @InjectMocks
     private usuarioService usuarioService;
