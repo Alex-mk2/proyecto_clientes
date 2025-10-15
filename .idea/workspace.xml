@@ -4,18 +4,30 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5eaadea8-e1bf-46c9-862f-ff566e3bf184" name="Changes" comment="Pruebas unitarias terminadas">
-      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/resources/application-test.yml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/repository/clienteRepositoryH2IT.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/repository/ticketRepositoryH2IT.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/repository/usuarioRepositoryH2IT.java" afterDir="false" />
+    <list default="true" id="5eaadea8-e1bf-46c9-862f-ff566e3bf184" name="Changes" comment="Pruebas con integración H2 y Flyway, funcionales">
+      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/config/AppConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/config/JwtAuthFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/config/JwtService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/config/SecurityConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/controller/AuthController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/repository/TokenRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/service/JpaUserDetailsService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/resources/application-dev.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/resources/application-prod.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/resources/application.yml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/2c5091a5-4d2a-4116-91df-e024baf68a68.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/2c5091a5-4d2a-4116-91df-e024baf68a68.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/2c5091a5-4d2a-4116-91df-e024baf68a68/storage_v2/_src_/database/crm.3oEBAA/schema/information_schema.FNRwLQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/2c5091a5-4d2a-4116-91df-e024baf68a68/storage_v2/_src_/database/crm.3oEBAA/schema/pg_catalog.0S1ZNQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/2c5091a5-4d2a-4116-91df-e024baf68a68/storage_v2/_src_/database/crm.3oEBAA/schema/public.abK9xQ.meta" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/2c5091a5-4d2a-4116-91df-e024baf68a68/storage_v2/_src_/database/crm.3oEBAA/schema/public.abK9xQ.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/ClientesApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/ClientesApplicationTests.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/ClientesTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/ClientesTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/TicketsTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/TicketsTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/UsuarioTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/test/java/com/proyecto/clientes/UsuarioTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/controller/clienteController.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/controller/clienteController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/controller/usuarioController.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/controller/usuarioController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/entity/usuarioEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/entity/usuarioEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/repository/usuarioRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/repository/usuarioRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/service/usuarioService.java" beforeDir="false" afterPath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/java/com/proyecto/clientes/service/usuarioService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sistema-clientes-backend/clientes/src/main/resources/application.properties" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -120,7 +132,7 @@
       <recent name="com.proyecto.clientes.repository" />
     </key>
   </component>
-  <component name="RunManager" selected="JUnit.usuarioRepositoryH2IT">
+  <component name="RunManager">
     <configuration name="clienteRepositoryH2IT" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="clientes" />
       <extension name="coverage">
@@ -235,7 +247,9 @@
       <workItem from="1760417265253" duration="1635000" />
       <workItem from="1760463843428" duration="8140000" />
       <workItem from="1760474847042" duration="2000" />
-      <workItem from="1760475085467" duration="630000" />
+      <workItem from="1760475085467" duration="882000" />
+      <workItem from="1760484022290" duration="5727000" />
+      <workItem from="1760550796969" duration="10017000" />
     </task>
     <task id="LOCAL-00001" summary="Cambios en la estructura">
       <option name="closed" value="true" />
@@ -269,7 +283,15 @@
       <option name="project" value="LOCAL" />
       <updated>1760406587370</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="Pruebas con integración H2 y Flyway, funcionales">
+      <option name="closed" value="true" />
+      <created>1760475796512</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1760475796512</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -291,6 +313,7 @@
     <MESSAGE value="Avances proyecto CRM, se adjunta documento de avance y modelo de diagrama" />
     <MESSAGE value="Creacion de pruebas unitarias con mokito" />
     <MESSAGE value="Pruebas unitarias terminadas" />
-    <option name="LAST_COMMIT_MESSAGE" value="Pruebas unitarias terminadas" />
+    <MESSAGE value="Pruebas con integración H2 y Flyway, funcionales" />
+    <option name="LAST_COMMIT_MESSAGE" value="Pruebas con integración H2 y Flyway, funcionales" />
   </component>
 </project>

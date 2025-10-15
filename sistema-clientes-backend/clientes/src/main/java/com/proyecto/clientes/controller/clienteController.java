@@ -2,6 +2,7 @@ package com.proyecto.clientes.controller;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
 import com.proyecto.clientes.service.clienteService;
 import com.proyecto.clientes.entity.clienteEntity;
@@ -20,12 +21,14 @@ public class clienteController{
         return ResponseEntity.ok().body(clientes);
     }
 
+    @PreAuthorize("hasRole('ADMIN')")
     @PostMapping()
     public ResponseEntity<clienteEntity> saveCliente(@RequestBody clienteEntity cliente){
         clienteEntity newCliente = clienteService.createCliente(cliente);
         return ResponseEntity.ok().body(newCliente);
     }
 
+    @PreAuthorize("hasRole('ADMIN')")
     @DeleteMapping("/{id}")
     public ResponseEntity<Void> deleteCliente(@PathVariable Long id) {
         clienteService.deleteCliente(id);

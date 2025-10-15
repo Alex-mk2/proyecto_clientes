@@ -4,6 +4,7 @@ import com.proyecto.clientes.repository.usuarioRepository;
 import com.proyecto.clientes.entity.usuarioEntity;
 
 import java.util.List;
+import java.util.Optional;
 
 @Service
 public class usuarioService{
@@ -39,5 +40,9 @@ public class usuarioService{
     }
     public List<usuarioEntity> findAllUsuarios(){
         return usuarioRepository.findAll();
+    }
+
+    public Optional<usuarioEntity> findByUsername(String username){
+        return usuarioRepository.findByUsername(username);
     }
 }

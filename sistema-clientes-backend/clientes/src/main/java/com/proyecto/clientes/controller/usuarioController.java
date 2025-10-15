@@ -21,7 +21,7 @@ public class usuarioController {
     }
 
     @PostMapping()
-    public ResponseEntity<usuarioEntity> saveUsuario(usuarioEntity usuario) {
+    public ResponseEntity<usuarioEntity> saveUsuario(@RequestBody usuarioEntity usuario) {
         usuarioEntity newUsuario = usuarioService.saveUsuario(usuario);
         return ResponseEntity.ok().body(newUsuario);
     }

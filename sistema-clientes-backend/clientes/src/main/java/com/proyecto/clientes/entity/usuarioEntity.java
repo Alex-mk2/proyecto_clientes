@@ -1,6 +1,4 @@
 package com.proyecto.clientes.entity;
-
-
 import jakarta.persistence.*;
 import lombok.*;
 import java.util.List;
